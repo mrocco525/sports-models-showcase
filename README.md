@@ -21,7 +21,7 @@ grading and reporting tools.
 ## Architecture
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Data refresh] --> B[Feature build]
     B --> C[Model]
     C --> D[Market anchor]
@@ -95,11 +95,11 @@ market expected.
 
 | Sport | Graded predictions | Hit rate | Market break-even | Difference | Date range |
 |---|---|---|---|---|---|
-| NBA | 343 | 54.5% | 53.8% | +0.7 pts | Apr 2026 to Dec 2026 |
-| MLB | 939 | 55.0% | 51.9% | +3.1 pts | Jul 2025 to Oct 2026 |
-| NFL | 138 | 52.2% | 52.6% | -0.4 pts | Oct 2025 to Dec 2026 |
-| NCAAF | 147 | 45.1% | 51.9% | -6.8 pts | Aug 2025 to Dec 2026 |
-| **Overall** | **1,567** | **53.7%** | **52.4%** | **+1.3 pts** | Jul 2025 to Dec 2026 |
+| NBA | 343 | 54.5% | 53.8% | +0.7 pts | Apr '26–Dec '26 |
+| MLB | 939 | 55.0% | 51.9% | +3.1 pts | Jul '25–Oct '26 |
+| NFL | 138 | 52.2% | 52.6% | -0.4 pts | Oct '25–Dec '26 |
+| NCAAF | 147 | 45.1% | 51.9% | -6.8 pts | Aug '25–Dec '26 |
+| **Overall** | **1,567** | **53.7%** | **52.4%** | **+1.3 pts** | Jul '25–Dec '26 |
 
 ### Closing-line value (where tracked)
 
