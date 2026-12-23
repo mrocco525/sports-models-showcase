@@ -110,7 +110,7 @@ market expected.
 
 CLV is not yet tracked for MLB or NCAAF.
 
-![Hit rate vs. market break-even by sport](images/hit_rate_by_sport.png)
+![Hit rate vs. market break-even by sport](images/hit_rate_by_sport_v2.png)
 
 ![Cumulative graded predictions](images/cumulative_graded.png)
 
